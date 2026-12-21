@@ -1,0 +1,13 @@
+name: game_ui
+description: Reusable Flutter application shell, theme and settings screen.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  material_ui: ^1.14.0
+  game_core:
+    path: ../game_core

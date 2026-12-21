@@ -1,0 +1,28 @@
+name: core_demo
+description: Neutral GameCore SDK and persistence demonstration.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  flutter_riverpod: ^3.5.0
+  game_core:
+    path: ../../packages/game_core
+  game_services:
+    path: ../../packages/game_services
+  game_ui:
+    path: ../../packages/game_ui
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
